@@ -196,7 +196,7 @@ Die Bodenfeuchte wird mit demselben Prinzip übertragen: **0,5 V bis 10 V entspr
 
 | Datei | Inhalt |
 |---|---|
-| 📘 [`Projektmappe/`](Projektmappe) | Alle Versionen der Projektmappe (Word): `Projektmappe_V1.docx`, `Projektmappe_V2.docx`, `Projektmappe_V3.docx`, `Projektmappe_V3.1.docx`, `Projektmappe_V3.2.docx` (aktuell, alle Schwellwerte bestätigt) mit Deckblatt, Inhaltsverzeichnis, Skizze, Beschreibung, Zeitplan, Definition und Quellen |
+| 📘 [`Projektmappe/`](Projektmappe) | Alle Versionen der Projektmappe (Word): `Projektmappe_V1.docx`, `Projektmappe_V2.docx`, `Projektmappe_V3.docx`, `Projektmappe_V3.1.docx`, `ProjektmappeV3.2.docx` (aktuell, alle Schwellwerte bestätigt) mit Deckblatt, Inhaltsverzeichnis, Skizze, Beschreibung, Zeitplan, Definition und Quellen |
 | 📄 [`Projektmappe.md`](Projektmappe.md) | Dieselben Inhalte als Text, direkt auf GitHub lesbar |
 | 🖼️ [`Skizze/`](Skizze) | Lageplan (`Lageplan_V1.png` alt, `Lageplan_V2.png` neu mit farbigen Kabeln) und 3D-Ansichten (`SmartGrow_3D_*_V2.png`) |
 
