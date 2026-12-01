@@ -8,11 +8,11 @@ Die Word-Version mit Deckblatt und Inhaltsverzeichnis ist [`Projektmappe/Projekt
 
 Lageplan des Modell-Gewächshauses mit Steuerbox, Gewächshaus, Lüftern, Heizung, Pumpe und Becken.
 
-![Lageplan des SmartGrow-Gewächshauses](Skizze/Lageplan_V2.png)
+![Lageplan des SmartGrow-Gewächshauses](Skizze/LageplanV2.png)
 
 *Abbildung 1: Lageplan des SmartGrow-Gewächshauses*
 
-![3D-Ansicht des SmartGrow-Gewächshauses](Skizze/SmartGrow_3D_Ansicht_beschriftet_V2.png)
+![3D-Ansicht des SmartGrow-Gewächshauses](Skizze/SmartGrow_3D_Ansicht_beschriftetV2.png)
 
 *Abbildung 2: 3D-Ansicht des SmartGrow-Gewächshauses (Nummern siehe Bauteil-Liste im Bild)*
 
