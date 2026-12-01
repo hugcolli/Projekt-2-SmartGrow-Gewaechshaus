@@ -173,7 +173,7 @@ Die Bodenfeuchte wird mit demselben Prinzip übertragen: **0,5 V bis 10 V entspr
 | Simulation B1, B2 | DC-DC-Wandler HW-140 | 5,5–30 V Eingang · 0,5–30 V Ausgang · 3 A |
 
 > [!NOTE]
-> Einzelne Typen und Bereiche werden noch im Katalog geprüft. Die Hauptkomponenten stehen in der `Projektmappe.docx`, die vollständige Stückliste folgt mit dem EPLAN-Projekt.
+> Einzelne Typen und Bereiche werden noch im Katalog geprüft. Die Hauptkomponenten stehen in der [`ProjektmappeV3.3.docx`](Projektmappe/ProjektmappeV3.3.docx), die vollständige Stückliste folgt mit dem EPLAN-Projekt.
 
 ---
 
