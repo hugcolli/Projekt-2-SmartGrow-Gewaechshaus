@@ -161,7 +161,7 @@ Die Bodenfeuchte wird mit demselben Prinzip übertragen: **0,5 V bis 10 V entspr
 | Pumpe M3 | Siemens 1LE1001-0CB22-2AA4 | 400 V · 0,76 A |
 | Schütze K1–K3 | Siemens Sirius 3RT2015-2BB42 | Steuerspannung 24 V DC · 3 kW (AC-3) |
 | Motorschutz F3, F4 | Siemens 3VU1300-1MC00 | 0,16–0,24 A · eingestellt auf 0,16 A (Lüfter ziehen 0,12 A, mit Lehrer abgesprochen) |
-| Motorschutz F5 | Moeller PKZM0-1 | 0,63–1 A · eingestellt auf 0,76 A |
+| Motorschutz F5 | Siemens 3VU1300-1MF00 | 0,6–1 A · eingestellt auf 0,76 A |
 | Netzteil T1 | EREA DR-SPS45W24V | 100–240 V AC auf 24 V DC · 45 W |
 | Hauptschalter Q1 | Siemens 3LD3054-0TL53 | 3-polig · 400 V |
 | Leitungsschutz F1, F2 | Siemens 5SY6202-7 / 5SY6102-7 | C · 2 A |
@@ -173,7 +173,7 @@ Die Bodenfeuchte wird mit demselben Prinzip übertragen: **0,5 V bis 10 V entspr
 | Simulation B1, B2 | DC-DC-Wandler HW-140 | 5,5–30 V Eingang · 0,5–30 V Ausgang · 3 A |
 
 > [!NOTE]
-> Einzelne Typen und Bereiche werden noch im Katalog geprüft. Die Hauptkomponenten stehen in der [`ProjektmappeV3.4.docx`](Projektmappe/ProjektmappeV3.4.docx), die vollständige Stückliste folgt mit dem EPLAN-Projekt.
+> Einzelne Typen und Bereiche werden noch im Katalog geprüft. Die Hauptkomponenten stehen in der [`ProjektmappeV3.5.docx`](Projektmappe/ProjektmappeV3.5.docx), die vollständige Stückliste folgt mit dem EPLAN-Projekt.
 
 ---
 
@@ -196,7 +196,7 @@ Die Bodenfeuchte wird mit demselben Prinzip übertragen: **0,5 V bis 10 V entspr
 
 | Datei | Inhalt |
 |---|---|
-| 📘 [`Projektmappe/`](Projektmappe) | Die aktuelle Projektmappe [`ProjektmappeV3.4.docx`](Projektmappe/ProjektmappeV3.4.docx) (Word) mit Deckblatt, Inhaltsverzeichnis, Skizze, Beschreibung, Zeitplan, Definition und Quellen. Die älteren Versionen V1 bis V3.3 liegen im Unterordner [`Archiv/`](Projektmappe/Archiv) |
+| 📘 [`Projektmappe/`](Projektmappe) | Die aktuelle Projektmappe [`ProjektmappeV3.5.docx`](Projektmappe/ProjektmappeV3.5.docx) (Word) mit Deckblatt, Inhaltsverzeichnis, Skizze, Beschreibung, Zeitplan, Definition und Quellen. Die älteren Versionen V1 bis V3.3 liegen im Unterordner [`Archiv/`](Projektmappe/Archiv) (V3.4 mit Stromrechnung, V3.5 aktuell mit Siemens-Motorschutz F5) |
 | 📄 [`Projektmappe/Projektmappe.md`](Projektmappe/Projektmappe.md) | Dieselben Inhalte als Text, direkt auf GitHub lesbar |
 | 🖼️ [`Skizze/`](Skizze) | Lageplan (`LageplanV2.png`, mit farbigen Kabeln) und 3D-Ansichten (`SmartGrow3D*V2.png`). Der alte Lageplan V1 liegt in [`Archiv/`](Skizze/Archiv) |
 | 🔌 [`Eplan/`](Eplan) | EPLAN-Projekt mit Stromlaufplan und Klemmenplan (folgt) |

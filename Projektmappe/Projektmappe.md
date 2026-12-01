@@ -2,7 +2,7 @@
 
 Gewächshaus-Klimasteuerung mit Siemens LOGO! · Hugo Collienne · Klasse 4.ET · Schuljahr 2026–2027
 
-Die Word-Version mit Deckblatt und Inhaltsverzeichnis ist [`ProjektmappeV3.4.docx`](ProjektmappeV3.4.docx).
+Die Word-Version mit Deckblatt und Inhaltsverzeichnis ist [`ProjektmappeV3.5.docx`](ProjektmappeV3.5.docx).
 
 # 1 Skizze
 
@@ -42,7 +42,7 @@ Die Sensoren für Temperatur, Bodenfeuchte und Durchfluss werden im Modell mit S
 | **M3**         | Pumpenmotor Siemens 1LE1001-0CB22-2AA4                 | Wasserförderung zur Tropfbewässerung         |
 | **K1 bis K3**  | Schütz 3RT2015-2BB42, 24 V DC                          | Schalten Lüfter 1, Lüfter 2 und Pumpe        |
 | **F3, F4**     | Motorschutzschalter Siemens 3VU1300-1MC00, 0,16–0,24 A | Schutz der Lüftermotoren, Einstellung 0,16 A |
-| **F5**         | Motorschutzschalter Moeller PKZM0-1, 0,63–1 A          | Schutz der Pumpe, Einstellung 0,76 A         |
+| **F5**         | Motorschutzschalter Siemens 3VU1300-1MF00, 0,6–1 A | Schutz der Pumpe, Einstellung 0,76 A         |
 | **T1**         | Netzteil EREA DR-SPS45W24V, 24 V DC, 45 W                       | Versorgung der Steuerung                     |
 | **S0**         | Not-Halt 3SU1801-0NB00-2AC2                            | Sofort-Stopp, 2 Öffner                       |
 | **S1, S2, S3** | Wahlschalter, Quittier-Taster, Schalter Durchfluss     | Bedienung und Simulation                     |
@@ -162,7 +162,7 @@ Definition der leistungsrelevanten mechanischen Angaben. Alle Motoren sind Drehs
 | **Getriebe**                          | 4GN50K, Untersetzung 50:1            | kein Getriebe              |
 | **Drehzahl am Lüfter**                | 26 U/min (1300 : 50)                 | 1395 U/min                 |
 | **Nennmoment am Motor M (berechnet)** | 0,18 Nm                              | 1,71 Nm                    |
-| **Motorschutzschalter**               | 3VU1300-1MC00, 0,16 A                | PKZM0-1, 0,76 A            |
+| **Motorschutzschalter**               | 3VU1300-1MC00, 0,16 A                | 3VU1300-1MF00, 0,76 A |
 
 Das Nennmoment wird aus Leistung und Drehzahl berechnet:
 
