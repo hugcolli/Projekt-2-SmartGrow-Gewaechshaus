@@ -1,0 +1,10 @@
+# Word und Windows
+~$*
+*.tmp
+
+# EPLAN
+*.lck
+
+# System
+Thumbs.db
+.DS_Store

@@ -196,9 +196,10 @@ Die Bodenfeuchte wird mit demselben Prinzip übertragen: **0,5 V bis 10 V entspr
 
 | Datei | Inhalt |
 |---|---|
-| 📘 [`Projektmappe/`](Projektmappe) | Alle Versionen der Projektmappe (Word): `ProjektmappeV1.docx`, `ProjektmappeV2.docx`, `ProjektmappeV3.docx`, `ProjektmappeV3.1.docx`, `ProjektmappeV3.2.docx` (alle Schwellwerte bestätigt), `ProjektmappeV3.3.docx` (neues Netzteil), `ProjektmappeV3.4.docx` (aktuell, Stromrechnung der 24-V-Seite) mit Deckblatt, Inhaltsverzeichnis, Skizze, Beschreibung, Zeitplan, Definition und Quellen |
-| 📄 [`Projektmappe.md`](Projektmappe.md) | Dieselben Inhalte als Text, direkt auf GitHub lesbar |
-| 🖼️ [`Skizze/`](Skizze) | Lageplan (`LageplanV1.png` alt, `LageplanV2.png` neu mit farbigen Kabeln) und 3D-Ansichten (`SmartGrow3D*V2.png`) |
+| 📘 [`Projektmappe/`](Projektmappe) | Die aktuelle Projektmappe [`ProjektmappeV3.4.docx`](Projektmappe/ProjektmappeV3.4.docx) (Word) mit Deckblatt, Inhaltsverzeichnis, Skizze, Beschreibung, Zeitplan, Definition und Quellen. Die älteren Versionen V1 bis V3.3 liegen im Unterordner [`Archiv/`](Projektmappe/Archiv) |
+| 📄 [`Projektmappe/Projektmappe.md`](Projektmappe/Projektmappe.md) | Dieselben Inhalte als Text, direkt auf GitHub lesbar |
+| 🖼️ [`Skizze/`](Skizze) | Lageplan (`LageplanV2.png`, mit farbigen Kabeln) und 3D-Ansichten (`SmartGrow3D*V2.png`). Der alte Lageplan V1 liegt in [`Archiv/`](Skizze/Archiv) |
+| 🔌 [`Eplan/`](Eplan) | EPLAN-Projekt mit Stromlaufplan und Klemmenplan (folgt) |
 
 > [!NOTE]
 > Schaltplan (EPLAN), LOGO!-Programm und Zeitplan folgen, sobald sie fertig sind.

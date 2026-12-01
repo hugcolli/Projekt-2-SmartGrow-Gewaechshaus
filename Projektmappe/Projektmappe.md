@@ -2,17 +2,17 @@
 
 Gewächshaus-Klimasteuerung mit Siemens LOGO! · Hugo Collienne · Klasse 4.ET · Schuljahr 2026–2027
 
-Die Word-Version mit Deckblatt und Inhaltsverzeichnis ist [`Projektmappe/ProjektmappeV3.4.docx`](Projektmappe/ProjektmappeV3.4.docx).
+Die Word-Version mit Deckblatt und Inhaltsverzeichnis ist [`ProjektmappeV3.4.docx`](ProjektmappeV3.4.docx).
 
 # 1 Skizze
 
 Lageplan des Modell-Gewächshauses mit Steuerbox, Gewächshaus, Lüftern, Heizung, Pumpe und Becken.
 
-![Lageplan des SmartGrow-Gewächshauses](Skizze/LageplanV2.png)
+![Lageplan des SmartGrow-Gewächshauses](../Skizze/LageplanV2.png)
 
 *Abbildung 1: Lageplan des SmartGrow-Gewächshauses*
 
-![3D-Ansicht des SmartGrow-Gewächshauses](Skizze/SmartGrow3DAnsichtbeschriftetV2.png)
+![3D-Ansicht des SmartGrow-Gewächshauses](../Skizze/SmartGrow3DAnsichtbeschriftetV2.png)
 
 *Abbildung 2: 3D-Ansicht des SmartGrow-Gewächshauses (Nummern siehe Bauteil-Liste im Bild)*
 
