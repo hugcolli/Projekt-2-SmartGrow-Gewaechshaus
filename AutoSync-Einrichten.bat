@@ -6,20 +6,19 @@ echo ==============================================
 echo   Automatischer Abgleich mit GitHub einrichten
 echo ==============================================
 echo.
-echo Wo liegt dein EPLAN-Projekt auf dem USB-Stick?
-echo Beispiel: F:\EPLAN
-echo Leer lassen und Enter druecken = ohne USB-Stick.
-echo.
-set STICK=
-set /p STICK=Pfad zum EPLAN-Ordner auf dem Stick: 
-if not defined STICK if exist Stick.txt del Stick.txt
-if defined STICK >Stick.txt echo %STICK%
-echo.
-schtasks /create /tn "SmartGrow-AutoSync" /tr "wscript.exe \"%~dp0SyncAutoHidden.vbs\"" /sc minute /mo 5 /f
+if not exist ".git" (
+  echo FEHLER: Bitte zuerst einmal Sync.bat starten.
+  goto :fehler
+)
+if not exist "%LOCALAPPDATA%\SmartGrowSync" mkdir "%LOCALAPPDATA%\SmartGrowSync"
+copy /Y "%~dp0SyncAutoHidden.vbs" "%LOCALAPPDATA%\SmartGrowSync\SyncAutoHidden.vbs" >nul
+if errorlevel 1 goto :fehler
+schtasks /create /tn "SmartGrow-AutoSync" /tr "wscript.exe \"%LOCALAPPDATA%\SmartGrowSync\SyncAutoHidden.vbs\"" /sc minute /mo 5 /f
 if errorlevel 1 goto :fehler
 schtasks /run /tn "SmartGrow-AutoSync" >nul 2>&1
 echo.
 echo FERTIG: Alle 5 Minuten wird jetzt automatisch abgeglichen.
+echo Der Stick darf auch mal fehlen. Dann wartet der Abgleich still.
 echo Das Ergebnis des letzten Abgleichs steht in SyncLog.txt.
 echo Abschalten: AutoSync-Entfernen.bat
 echo.
