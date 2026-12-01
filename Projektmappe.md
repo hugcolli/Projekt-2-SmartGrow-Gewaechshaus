@@ -2,7 +2,7 @@
 
 Gewächshaus-Klimasteuerung mit Siemens LOGO! · Hugo Collienne · Klasse 4.ET · Schuljahr 2026–2027
 
-Die Word-Version mit Deckblatt und Inhaltsverzeichnis ist [`Projektmappe/Projektmappe_V2.docx`](Projektmappe/Projektmappe_V2.docx).
+Die Word-Version mit Deckblatt und Inhaltsverzeichnis ist [`Projektmappe/Projektmappe_V3.docx`](Projektmappe/Projektmappe_V3.docx).
 
 # 1 Skizze
 
