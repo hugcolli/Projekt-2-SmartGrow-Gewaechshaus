@@ -12,7 +12,7 @@ Lageplan des Modell-Gewächshauses mit Steuerbox, Gewächshaus, Lüftern, Heizun
 
 *Abbildung 1: Lageplan des SmartGrow-Gewächshauses*
 
-![3D-Ansicht des SmartGrow-Gewächshauses](Skizze/SmartGrow_3D_Ansicht_beschriftetV2.png)
+![3D-Ansicht des SmartGrow-Gewächshauses](Skizze/SmartGrow3DAnsichtbeschriftetV2.png)
 
 *Abbildung 2: 3D-Ansicht des SmartGrow-Gewächshauses (Nummern siehe Bauteil-Liste im Bild)*
 

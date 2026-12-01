@@ -12,7 +12,7 @@
 ![Plan](https://img.shields.io/badge/Schaltplan-EPLAN-e3001b)
 ![Status](https://img.shields.io/badge/Status-in%20Arbeit-orange)
 
-<img width="800" alt="3D-Ansicht des SmartGrow-Gewächshauses" src="Skizze/SmartGrow_3D_AnsichtV2.png" />
+<img width="800" alt="3D-Ansicht des SmartGrow-Gewächshauses" src="Skizze/SmartGrow3DAnsichtV2.png" />
 
 <img width="800" alt="Lageplan des SmartGrow-Gewächshauses" src="Skizze/LageplanV2.png" />
 
@@ -198,7 +198,7 @@ Die Bodenfeuchte wird mit demselben Prinzip übertragen: **0,5 V bis 10 V entspr
 |---|---|
 | 📘 [`Projektmappe/`](Projektmappe) | Alle Versionen der Projektmappe (Word): `ProjektmappeV1.docx`, `ProjektmappeV2.docx`, `ProjektmappeV3.docx`, `ProjektmappeV3.1.docx`, `ProjektmappeV3.2.docx` (aktuell, alle Schwellwerte bestätigt) mit Deckblatt, Inhaltsverzeichnis, Skizze, Beschreibung, Zeitplan, Definition und Quellen |
 | 📄 [`Projektmappe.md`](Projektmappe.md) | Dieselben Inhalte als Text, direkt auf GitHub lesbar |
-| 🖼️ [`Skizze/`](Skizze) | Lageplan (`LageplanV1.png` alt, `LageplanV2.png` neu mit farbigen Kabeln) und 3D-Ansichten (`SmartGrow_3D_*V2.png`) |
+| 🖼️ [`Skizze/`](Skizze) | Lageplan (`LageplanV1.png` alt, `LageplanV2.png` neu mit farbigen Kabeln) und 3D-Ansichten (`SmartGrow3D*V2.png`) |
 
 > [!NOTE]
 > Schaltplan (EPLAN), LOGO!-Programm und Zeitplan folgen, sobald sie fertig sind.
