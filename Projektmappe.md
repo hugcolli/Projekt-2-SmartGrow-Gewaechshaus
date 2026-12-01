@@ -8,7 +8,7 @@ Die Word-Version mit Deckblatt und Inhaltsverzeichnis ist [`Projektmappe.docx`](
 
 Lageplan des Modell-Gewächshauses mit Steuerbox, Gewächshaus, Lüftern, Heizung, Pumpe und Becken.
 
-![Lageplan des SmartGrow-Gewächshauses](Skizze/Lageplan.png)
+![Lageplan des SmartGrow-Gewächshauses](Skizze/Lageplan_V2.png)
 
 *Abbildung 1: Lageplan des SmartGrow-Gewächshauses*
 
