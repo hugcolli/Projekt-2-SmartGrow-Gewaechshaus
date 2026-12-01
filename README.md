@@ -162,7 +162,7 @@ Die Bodenfeuchte wird mit demselben Prinzip übertragen: **0,5 V bis 10 V entspr
 | Schütze K1–K3 | Siemens Sirius 3RT2015-2BB42 | Steuerspannung 24 V DC · 3 kW (AC-3) |
 | Motorschutz F3, F4 | Siemens 3VU1300-1MC00 | 0,16–0,24 A · eingestellt auf 0,16 A (Lüfter ziehen 0,12 A, mit Lehrer abgesprochen) |
 | Motorschutz F5 | Moeller PKZM0-1 | 0,63–1 A · eingestellt auf 0,76 A |
-| Netzteil T1 | Siemens SITOP PSU100L 6EP1334-1LB00 | 230 V AC auf 24 V DC · 10 A |
+| Netzteil T1 | EREA DR-SPS45W24V | 100–240 V AC auf 24 V DC · 45 W |
 | Hauptschalter Q1 | Siemens 3LD3054-0TL53 | 3-polig · 400 V |
 | Leitungsschutz F1, F2 | Siemens 5SY6202-7 / 5SY6102-7 | C · 2 A |
 | Not-Halt S0 | Siemens 3SU1801-0NB00-2AC2 | 2 Öffner · IP66 · Drehentriegelung |
@@ -196,7 +196,7 @@ Die Bodenfeuchte wird mit demselben Prinzip übertragen: **0,5 V bis 10 V entspr
 
 | Datei | Inhalt |
 |---|---|
-| 📘 [`Projektmappe/`](Projektmappe) | Alle Versionen der Projektmappe (Word): `ProjektmappeV1.docx`, `ProjektmappeV2.docx`, `ProjektmappeV3.docx`, `ProjektmappeV3.1.docx`, `ProjektmappeV3.2.docx` (aktuell, alle Schwellwerte bestätigt) mit Deckblatt, Inhaltsverzeichnis, Skizze, Beschreibung, Zeitplan, Definition und Quellen |
+| 📘 [`Projektmappe/`](Projektmappe) | Alle Versionen der Projektmappe (Word): `ProjektmappeV1.docx`, `ProjektmappeV2.docx`, `ProjektmappeV3.docx`, `ProjektmappeV3.1.docx`, `ProjektmappeV3.2.docx` (alle Schwellwerte bestätigt), `ProjektmappeV3.3.docx` (aktuell, neues Netzteil) mit Deckblatt, Inhaltsverzeichnis, Skizze, Beschreibung, Zeitplan, Definition und Quellen |
 | 📄 [`Projektmappe.md`](Projektmappe.md) | Dieselben Inhalte als Text, direkt auf GitHub lesbar |
 | 🖼️ [`Skizze/`](Skizze) | Lageplan (`LageplanV1.png` alt, `LageplanV2.png` neu mit farbigen Kabeln) und 3D-Ansichten (`SmartGrow3D*V2.png`) |
 

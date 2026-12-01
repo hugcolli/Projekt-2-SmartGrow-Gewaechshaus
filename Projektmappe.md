@@ -2,7 +2,7 @@
 
 Gewächshaus-Klimasteuerung mit Siemens LOGO! · Hugo Collienne · Klasse 4.ET · Schuljahr 2026–2027
 
-Die Word-Version mit Deckblatt und Inhaltsverzeichnis ist [`Projektmappe/ProjektmappeV3.2.docx`](Projektmappe/ProjektmappeV3.2.docx).
+Die Word-Version mit Deckblatt und Inhaltsverzeichnis ist [`Projektmappe/ProjektmappeV3.3.docx`](Projektmappe/ProjektmappeV3.3.docx).
 
 # 1 Skizze
 
@@ -43,7 +43,7 @@ Die Sensoren für Temperatur, Bodenfeuchte und Durchfluss werden im Modell mit S
 | **K1 bis K3**  | Schütz 3RT2015-2BB42, 24 V DC                          | Schalten Lüfter 1, Lüfter 2 und Pumpe        |
 | **F3, F4**     | Motorschutzschalter Siemens 3VU1300-1MC00, 0,16–0,24 A | Schutz der Lüftermotoren, Einstellung 0,16 A |
 | **F5**         | Motorschutzschalter Moeller PKZM0-1, 0,63–1 A          | Schutz der Pumpe, Einstellung 0,76 A         |
-| **T1**         | Netzteil SITOP PSU100L 24 V/10 A                       | Versorgung der Steuerung                     |
+| **T1**         | Netzteil EREA DR-SPS45W24V, 24 V DC, 45 W                       | Versorgung der Steuerung                     |
 | **S0**         | Not-Halt 3SU1801-0NB00-2AC2                            | Sofort-Stopp, 2 Öffner                       |
 | **S1, S2, S3** | Wahlschalter, Quittier-Taster, Schalter Durchfluss     | Bedienung und Simulation                     |
 | **P1 bis P3**  | Leuchte rot (Heizung), 2 × Leuchte gelb                | Heizung, Störung, Kein Durchfluss            |
